@@ -5,6 +5,7 @@ from execution_engine.orchestrator import TaskOrchestrator
 from execution_engine.context_loader import ContextLoader
 from execution_engine.reasoning_engine import ReasoningEngine
 from execution_engine.executor import Executor
+from execution_engine.audit_trail import AuditTrail
 
 __version__ = "1.0.0"
 
@@ -16,4 +17,5 @@ __all__ = [
     "ContextLoader",
     "ReasoningEngine",
     "Executor",
+    "AuditTrail",
 ]
