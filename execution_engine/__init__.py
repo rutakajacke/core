@@ -7,6 +7,7 @@ from execution_engine.reasoning_engine import ReasoningEngine
 from execution_engine.executor import Executor
 from execution_engine.audit_trail import AuditTrail
 from execution_engine.escalation_handler import EscalationHandler
+from execution_engine.reporter import Reporter
 
 __version__ = "1.0.0"
 
@@ -20,4 +21,5 @@ __all__ = [
     "Executor",
     "AuditTrail",
     "EscalationHandler",
+    "Reporter",
 ]
